@@ -1,4 +1,4 @@
-🇬🇧 English | VPN Destroyer
+ VPN Destroyer
 
 VPN Destroyer — More Than Just a Connection Tool.
 
